@@ -1,0 +1,233 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f5f9;
+  color: #263247;
+  line-height: 1.5;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 42px 18px;
+}
+
+.form-card {
+  width: min(820px, 100%);
+  margin: 0 auto;
+  padding: 36px;
+  background: #ffffff;
+  border: 1px solid #e5e9f0;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(31, 48, 75, 0.08);
+}
+
+.page-header {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #6478a5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+h1 {
+  margin: 0;
+  color: #202d45;
+  font-size: clamp(26px, 4vw, 34px);
+}
+
+.subtitle {
+  margin: 9px 0 0;
+  color: #758096;
+  font-size: 14px;
+}
+
+.registration-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.registration-table td,
+.registration-table th {
+  padding: 13px 14px;
+  border: 1px solid #e6eaf1;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.registration-table td:first-child {
+  width: 31%;
+  color: #34425b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.section-row th {
+  padding: 12px 14px;
+  background: #eef2f9;
+  color: #344a70;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+input:not([type="radio"]):not([type="checkbox"]):not([type="file"]),
+select,
+textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid #d8deea;
+  border-radius: 7px;
+  background: #fff;
+  color: #263247;
+  font: inherit;
+  font-size: 14px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #cbd6eb;
+  border-color: #7186b2;
+}
+
+input[type="file"] {
+  max-width: 100%;
+  font-size: 13px;
+}
+
+.choice-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  font-size: 14px;
+}
+
+.choice-group label,
+.terms-row label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.choice-group input,
+.terms-row input {
+  accent-color: #526b9a;
+}
+
+.terms-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 22px 0;
+  font-size: 14px;
+}
+
+a {
+  color: #526b9a;
+  font-weight: 600;
+}
+
+a:hover {
+  color: #30466f;
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+button {
+  min-width: 145px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.submit-btn {
+  background: #405b8b;
+  color: #fff;
+}
+
+.submit-btn:hover {
+  background: #30466f;
+}
+
+.reset-btn {
+  background: #edf0f5;
+  color: #46536a;
+}
+
+.reset-btn:hover {
+  background: #e0e5ed;
+}
+
+.footer-note {
+  margin: 22px 0 0;
+  color: #8791a2;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 18px 10px;
+  }
+
+  .form-card {
+    padding: 22px 14px;
+  }
+
+  .registration-table,
+  .registration-table tbody,
+  .registration-table tr,
+  .registration-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .registration-table td:first-child {
+    width: 100%;
+    padding-bottom: 5px;
+    border-bottom: 0;
+  }
+
+  .registration-table td + td {
+    padding-top: 7px;
+  }
+
+  .registration-table tr {
+    border-bottom: 1px solid #e6eaf1;
+  }
+
+  .registration-table td {
+    border: 0;
+  }
+
+  .registration-table .section-row th {
+    display: table-cell;
+    width: 100%;
+  }
+
+  .terms-row {
+    align-items: flex-start;
+  }
+}
